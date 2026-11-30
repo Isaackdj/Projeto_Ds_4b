@@ -48,7 +48,7 @@ CREATE TABLE Tratamentos (
 insert into Clientes
 (nome, telefone, email, endereco)
 values
-('Ribeiro','12997884510','ribeiro@gmail.com','Endereço legal');
+('Ribeiro','12111111111','ribeiro@gmail.com','Endereço legal');
 
 insert into Animais
 (nome, raca, especie, id_cliente)
