@@ -6,7 +6,7 @@ CREATE TABLE Clientes(
 	id_cliente INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
     nome VARCHAR(60) NOT NULL,
     telefone CHAR(11) NOT NULL,
-    email VARCHAR(20),
+    email VARCHAR(40),
     endereco VARCHAR(60) NOT NULL
 );
 
@@ -23,7 +23,7 @@ CREATE TABLE Veterinarios (
 	id_vet INT PRIMARY KEY AUTO_INCREMENT NOT NULL,
     nome VARCHAR(60) NOT NULL,
     telefone CHAR(11),
-    email VARCHAR(20),
+    email VARCHAR(40),
     especialidade VARCHAR(60) NOT NULL
 );
 
@@ -44,3 +44,18 @@ CREATE TABLE Tratamentos (
     id_consulta INT NOT NULL,
 	FOREIGN KEY (id_consulta) REFERENCES consultas(id_consulta)
 );
+
+insert into Clientes
+(nome, telefone, email, endereco)
+values
+('Ribeiro','12997884510','ribeiro@gmail.com','Endereço legal');
+
+insert into Animais
+(nome, raca, especie, id_cliente)
+values
+('Cachorro do Ribeiro','Poodle','Poodle',1);
+
+insert into Veterinarios
+(nome, telefone, email, especialidade)
+values
+('Veterinarista Lucas','12999999999','emaiet@outlook.com','Veretenarios');
